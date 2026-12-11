@@ -1,0 +1,9 @@
+{
+  "name": "coda-pruebas",
+  "private": true,
+  "scripts": {
+    "prepare:qa": "php tests/db.php seed",
+    "test": "playwright test"
+  },
+  "devDependencies": { "@playwright/test": "1.58.2" }
+}
